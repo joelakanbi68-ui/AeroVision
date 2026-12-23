@@ -1,10 +1,14 @@
 # AeroVision | UAV flight tracking and signal analysis
 
+## [Open AeroVision website](https://joelakanbi68-ui.github.io/AeroVision/)
+
+Tap the link above to launch AeroVision in your browser.
+
 AeroVision tracks a drone’s blue LEDs in video and plots their movement alongside the audio spectrum. It runs locally in a browser with no installation or server required.
 
 ## Try it
 
-Download [index.html](index.html) using GitHub’s Download raw file button and open it in Chrome or Edge.
+[Open the website](https://joelakanbi68-ui.github.io/AeroVision/) to start. You can also download [index.html](index.html) and open it locally in Chrome or Edge.
 
 - Expand **Flight analysis & comparison** to explore two simulated flights. Demo 01 includes a one-second signal dropout so you can see how the filter handles missing data. Both datasets are synthetic and contain no recorded footage.
 - Select **Open video** to analyze a local recording. Use a fixed landscape camera with the blue LEDs visible. Play the entire clip once before comparing results.
